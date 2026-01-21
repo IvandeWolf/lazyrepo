@@ -1,0 +1,4 @@
+err type=*errors.Error
+err=unknown view
+Is ErrQuit=false
+Is ErrUnknownView=false
